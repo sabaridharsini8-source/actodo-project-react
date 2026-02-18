@@ -1,6 +1,6 @@
-import Header from './components/Header.jsx';
-import Card from './components/Card.jsx';
-import TodoContainer from './components/TodoContainer.jsx';
+import Header from './components/Header';
+import Card from './components/Card';
+import TodoContainer from './components/TodoContainer';
 import { BrowserRouter,Route,Routes } from 'react-router-dom';
 import Signup from './pages/Signup.jsx';
 import Login from './pages/Login.jsx';
