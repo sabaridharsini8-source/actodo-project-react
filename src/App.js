@@ -1,6 +1,3 @@
-import Header from './components/Header';
-import Card from './components/Card';
-import TodoContainer from './components/TodoContainer';
 import { BrowserRouter,Route,Routes } from 'react-router-dom';
 import Signup from './pages/Signup.jsx';
 import Login from './pages/Login.jsx';
@@ -25,18 +22,30 @@ function App()
     )
 
   return(
-    <div>
+  <div>
     <BrowserRouter>
+      <Routes>
 
-    <Routes>
-    <Route path='/' element={<Login users={users} setusers={setusers}/>}></Route>
-    <Route path='/signup' element={<Signup users={users} setusers={setusers}/>}></Route>
-    <Route path='/landing' element={<Landing/>}></Route>
-    </Routes>
+        <Route
+          path="/"
+          element={<Login users={users} setusers={setusers} />}
+        />
 
+        <Route
+          path="/signup"
+          element={<Signup users={users} setusers={setusers} />}
+        />
+
+        <Route
+          path="/landing"
+          element={<Landing />}
+        />
+
+      </Routes>
     </BrowserRouter>
   </div>
-  )
+);
+  
 }
 
 
